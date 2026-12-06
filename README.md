@@ -1,120 +1,61 @@
-# Hi there, I'm Vedavyas! 👋
-
 <div align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrMEtQH1/giphy.gif" width="25px">
-  <h3>✨ Welcome to My GitHub Profile ✨</h3>
-  <p>Passionate Developer | Software Entrepreneur | Tech Innovator</p>
-</div>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Code-Python-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Code-JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Code-HTML5-red?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Code-CSS3-blue?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</div>
+# Vedavyas Reddy Somu
 
----
+**Founder, Kittys Micro Solutions | SaaS Developer | Hyderabad, India**
 
-## 🚀 **What I'm Passionate About**
+Building practical business software for accounting, hospitality, education, healthcare and dairy operations.
 
-✨ **Building SaaS Products** - Creating innovative business accounting software solutions
+[![Website](https://img.shields.io/badge/Website-kittysms.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://kittysms.com)
+[![YouTube](https://img.shields.io/badge/YouTube-Kittys%20Micro%20Solutions-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@KittysMicroSolutions)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vedavyasreddy.s@gmail.com)
 
-🎬 **Content Creation** - Producing engaging tech content for YouTube and social media
-
-💼 **Entrepreneurship** - Growing Kittys Micro Solutions with creative solutions
-
-🔧 **Web Development** - Full-stack development with modern technologies
-
-📱 **Digital Marketing** - SEO optimization and strategic marketing
-
----
-
-## 🎯 **Current Projects**
-
-- **KMS Busy** - Advanced business accounting software
-- **KMS Hotel** - Hotel management system
-- **KMS School** - School management platform
-- **KMS Diagno** - Diagnostic center management
-- **KMS Milkey** - Dairy and milk management solution
-
----
-
-## 🌟 **My Skills & Expertise**
-
-### Programming Languages
-![Python](https://img.shields.io/badge/-Python-000?style=flat&logo=python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=flat&logo=javascript)
-![HTML5](https://img.shields.io/badge/-HTML5-000?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-000?style=flat&logo=css3)
-
-### Technologies & Tools
-![Git](https://img.shields.io/badge/-Git-000?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-000?style=flat&logo=github)
-![VS Code](https://img.shields.io/badge/-VS%20Code-000?style=flat&logo=visualstudiocode)
-![Docker](https://img.shields.io/badge/-Docker-000?style=flat&logo=docker)
-
-### Platforms & Services
-![YouTube](https://img.shields.io/badge/-YouTube-FF0000?style=flat&logo=youtube)
-![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
-
----
-
-## 📊 **GitHub Statistics**
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vedavyasreddysomu&show_icons=true&theme=radical" alt="GitHub Stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedavyasreddysomu&layout=compact&theme=radical" alt="Top Languages" />
 </div>
 
 ---
 
-## 🎬 **Featured Repositories**
+## About
 
-🌐 Check out my repositories for amazing projects in web development, SaaS, and business software!
+I am a software entrepreneur and full-stack developer, and I run **Kittys Micro Solutions (KMS)**. We design and build SaaS products that help small and mid-sized businesses manage accounts, operations and day-to-day workflows. I also publish tutorials and product walkthroughs on YouTube.
+
+## Products
+
+| Product | Description |
+| --- | --- |
+| **KMS Busy** | Business accounting software |
+| **KMS Hotel** | Hotel management system |
+| **KMS School** | School management platform |
+| **KMS Diagno** | Diagnostic center management |
+| **KMS Milkey** | Dairy and milk collection management |
+
+## Focus Areas
+
+- **SaaS product development** - accounting and business management software
+- **Full-stack web development** - modern, maintainable web applications
+- **Technical content** - tutorials and training videos on YouTube
+- **Digital marketing** - SEO and product growth
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+## GitHub Stats
+
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vedavyasreddysomu&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedavyasreddysomu&layout=compact&hide_border=true&theme=default" alt="Top languages" />
+</p>
 
 ---
-
-## 📞 **Let's Connect!**
 
 <div align="center">
-  <a href="https://github.com/vedavyasreddysomu">
-    <img src="https://img.shields.io/badge/GitHub-Profile-blue?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.youtube.com/@KittysMicroSolutions">
-    <img src="https://img.shields.io/badge/YouTube-Channel-red?style=for-the-badge&logo=youtube" />
-  </a>
-  <a href="https://kittysms.com">
-    <img src="https://img.shields.io/badge/Website-Portfolio-green?style=for-the-badge&logo=globe" />
-  </a>
-  <a href="mailto:vedavyasreddy.s@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-yellow?style=for-the-badge&logo=gmail" />
-  </a>
-</div>
 
----
+*Mission: to build reliable software that empowers businesses and creates meaningful digital experiences.*
 
-## 💡 **Fun Facts**
-
-- 🎯 I love transforming ideas into reality through code
-- 🌍 Based in Hyderabad, India
-- 🚀 Always learning and innovating
-- 💻 Passionate about creating solutions that impact businesses
-- 🎨 Believer in beautiful UI/UX design
-
----
-
-## 🏆 **My Mission**
-
-> **"To build innovative software solutions that empower businesses and create meaningful digital experiences."**
-
----
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Made%20with-❤️%20and%20Coffee-red" />
-  <br><br>
-  <p><strong>Thanks for visiting my profile! Feel free to explore my projects and connect with me! 🌟</strong></p>
 </div>
