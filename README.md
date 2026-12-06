@@ -1,85 +1,133 @@
 <p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Vedavyas%20Reddy%20Somu&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20AIML%20Student%20%7C%20Founder&descSize=18&descAlignY=56" alt="Header" />
+<img width="100%" src="./assets/header.svg" alt="Vedavyas Reddy Somu — System Architect, AIML Engineer" />
 </p>
 
 <p align="center">
-<a href="https://github.com/vedavyasreddysomu"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Founder+%E2%80%94+NextGigos+%26+Veda+Studios;System+Architect+%E2%80%94+Kittys+Micro+Solutions;Full-Stack+%7C+AI%2FML+%7C+Blockchain+%7C+UI%2FUX;Building+SaaS+products+that+solve+real+problems" alt="Typing intro" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=2800&pause=800&color=7DD3FC&center=true&vCenter=true&width=620&lines=System+Architect+%E2%80%94+Kittys+Micro+Solutions;Founder+%E2%80%94+Veda+Studios;Full-Stack+%E2%80%A2+AI%2FML+%E2%80%A2+Blockchain+%E2%80%A2+UI%2FUX;Designing+SaaS+products+that+solve+real+problems" alt="Typing intro" />
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/vedavyasreddysomu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://nextgigos.com"><img src="https://img.shields.io/badge/NextGigos-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NextGigos" /></a>
-<a href="https://kittysms.com"><img src="https://img.shields.io/badge/Kittys%20Micro%20Solutions-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Kittys Micro Solutions" /></a>
-<a href="https://youtube.com/@Vedavyas_reddy_somu"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="mailto:vedavyasreddy.s@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/vedavyasreddysomu"><img src="https://img.shields.io/badge/LinkedIn-0b1222?style=for-the-badge&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn" /></a>
+<a href="https://kittysms.com"><img src="https://img.shields.io/badge/Kittys%20Micro%20Solutions-0b1222?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" alt="Kittys Micro Solutions" /></a>
+<a href="https://youtube.com/@Vedavyas_reddy_somu"><img src="https://img.shields.io/badge/YouTube-0b1222?style=for-the-badge&logo=youtube&logoColor=f87171" alt="YouTube" /></a>
+<a href="mailto:vedavyasreddy.s@gmail.com"><img src="https://img.shields.io/badge/Email-0b1222?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
 </p>
 
----
+<br />
 
-## About Me
+<table>
+<tr>
+<td width="62%" valign="top">
 
-Third-year **B.Tech AIML** student at Sri Indu College of Engineering & Technology, Hyderabad, with hands-on experience in full-stack web development, AI/ML, blockchain, UI/UX design and SaaS architecture. I founded **NextGigos** and **Veda Studios**, and I am the **System Architect** at **Kittys Micro Solutions**.
+### About
 
-- **Education:** B.Tech, Artificial Intelligence & Machine Learning (2024 – 2028)
-- **Currently:** Blockchain & Token Development Intern at Devtiq, UI/UX Design Intern at Proxenix
-- **Location:** Hyderabad, India
+Third-year **B.Tech AIML** student at Sri Indu College of Engineering & Technology, Hyderabad. I work across full-stack web development, AI/ML, blockchain, UI/UX design and SaaS architecture.
 
-## Ventures & Roles
+I am the **System Architect** at **Kittys Micro Solutions** and the founder of **Veda Studios**, the production unit behind the animation web series *Rakshaka: One Spark*.
 
-| Organisation | Role | Focus |
-| --- | --- | --- |
-| [**NextGigos**](https://nextgigos.com) | Founder (2026 – Present) | Internship and talent platform |
-| **Veda Studios** | Founder | Animation web series production — *Rakshaka: One Spark* |
-| [**Kittys Micro Solutions**](https://kittysms.com) | System Architect (2023 – Present) | System design for the KMS SaaS suite and the live [UPOS App](https://upos.kittysms.com) |
+</td>
+<td width="38%" valign="top">
 
-## Experience
+### Now
 
-| Role | Company | Period |
-| --- | --- | --- |
-| Blockchain & Token Development Intern | Devtiq (with NextGigos) | Aug 2026 – Present |
+- Blockchain & Token Development Intern — **Devtiq**
+- UI/UX Design Intern — **Proxenix**
+- System Architect — **Kittys Micro Solutions**
+- Producing *Rakshaka: One Spark* — **Veda Studios**
+
+</td>
+</tr>
+</table>
+
+### Experience
+
+| Role | Organisation | Period |
+| :-- | :-- | :-- |
+| System Architect | Kittys Micro Solutions | 2023 – Present |
+| Blockchain & Token Development Intern | Devtiq | Aug 2026 – Present |
 | UI/UX Design Intern | Proxenix | Oct 2025 – Present |
 | Web Development Intern | Codveda Technologies | 2024 |
 
-## Featured Projects
+### Featured Work
 
-| Project | Stack | Highlights |
-| --- | --- | --- |
-| **Women's Safety Application** | Python, JavaScript, Geolocation API | One-tap SOS that shares live GPS location with trusted contacts |
-| **Plant Disease Detection** | Python, AI/ML, Image Classification | Diagnoses plant diseases from a photo and suggests eco-friendly treatments |
-| [**E-Commerce Platform**](https://github.com/vedavyasreddysomu/ecom_with_Database) | HTML, CSS, JavaScript, Database | Product listing, cart management and database-backed storage |
-| [**Location-Based Reminder**](https://github.com/vedavyasreddysomu/location-reminder-app) | JavaScript, Geofencing, Maps | Interactive map, ETA-based alarms and arrival notifications |
-| [**Daily Task Manager**](https://github.com/vedavyasreddysomu/daily-task-manager) | JavaScript, HTML, CSS | Organise and track daily tasks with persistent storage |
-| **KMS SaaS Suite** | SaaS Architecture | KMS Busy, Hotel, School, Diagno, Milkey and the live UPOS App |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Tech Stack
+**Women's Safety Application**<br />
+<sub>Python · JavaScript · Geolocation API</sub><br />
+One-tap SOS that shares live GPS location with trusted contacts.
+
+</td>
+<td width="50%" valign="top">
+
+**Plant Disease Detection**<br />
+<sub>Python · AI/ML · Image Classification</sub><br />
+Diagnoses plant diseases from a photo and suggests eco-friendly treatments.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+[**E-Commerce Platform**](https://github.com/vedavyasreddysomu/ecom_with_Database)<br />
+<sub>HTML · CSS · JavaScript · Database</sub><br />
+Product listing, cart management and database-backed storage.
+
+</td>
+<td valign="top">
+
+[**Location-Based Reminder**](https://github.com/vedavyasreddysomu/location-reminder-app)<br />
+<sub>JavaScript · Geofencing · Maps</sub><br />
+Interactive map, ETA-based alarms and arrival notifications.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+[**Daily Task Manager**](https://github.com/vedavyasreddysomu/daily-task-manager)<br />
+<sub>JavaScript · HTML · CSS</sub><br />
+Organise and track daily tasks with persistent storage.
+
+</td>
+<td valign="top">
+
+[**KMS SaaS Suite**](https://kittysms.com)<br />
+<sub>SaaS Architecture · System Design</sub><br />
+KMS Busy, Hotel, School, Diagno, Milkey and the live [UPOS App](https://upos.kittysms.com).
+
+</td>
+</tr>
+</table>
+
+### Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,docker,vscode,azure&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,docker,vscode,azure&theme=dark&perline=9" alt="Tech stack" />
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Machine%20Learning-0f2027?style=flat-square" />
-<img src="https://img.shields.io/badge/Claude%20API-0f2027?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-0f2027?style=flat-square" />
-<img src="https://img.shields.io/badge/Blockchain%20%26%20Tokens-0f2027?style=flat-square" />
-<img src="https://img.shields.io/badge/REST%20APIs-0f2027?style=flat-square" />
-<img src="https://img.shields.io/badge/System%20Design-0f2027?style=flat-square" />
-<img src="https://img.shields.io/badge/UI%2FUX%20Design-0f2027?style=flat-square" />
-<img src="https://img.shields.io/badge/Data%20Analysis-0f2027?style=flat-square" />
+<img src="https://img.shields.io/badge/Machine%20Learning-0b1222?style=flat-square" />
+<img src="https://img.shields.io/badge/Claude%20API-0b1222?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-0b1222?style=flat-square" />
+<img src="https://img.shields.io/badge/Blockchain%20%26%20Tokens-0b1222?style=flat-square" />
+<img src="https://img.shields.io/badge/REST%20APIs-0b1222?style=flat-square" />
+<img src="https://img.shields.io/badge/System%20Design-0b1222?style=flat-square" />
+<img src="https://img.shields.io/badge/UI%2FUX%20Design-0b1222?style=flat-square" />
+<img src="https://img.shields.io/badge/Data%20Analysis-0b1222?style=flat-square" />
 </p>
 
-## Achievements
+### Achievements
 
 - **Smart India Hackathon 2024** — national-level hackathon, Ministry of Education
 - **Codemania 2025** and **MSME Hackathon** — Looplabs
-- **Certifications:** Anthropic Academy, HackerRank Software Engineer, Infosys Springboard, Deloitte, Siemens, Tata (Forage), Microsoft Azure Developer Community
-
-## GitHub Analytics
+- **Certified by** Anthropic Academy, HackerRank, Infosys Springboard, Deloitte, Siemens, Tata and Microsoft Azure Developer Community
 
 <p align="center">
-<img height="170" src="https://streak-stats.demolab.com?user=vedavyasreddysomu&hide_border=true&theme=tokyonight&background=0d1117" alt="GitHub streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=vedavyasreddysomu&hide_border=true&theme=tokyonight&background=0b1222" alt="GitHub streak" />
 </p>
 
 <p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" alt="Footer" />
+<img width="100%" src="./assets/footer.svg" alt="Let's build something meaningful" />
 </p>
