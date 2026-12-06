@@ -77,12 +77,7 @@ Third-year **B.Tech AIML** student at Sri Indu College of Engineering & Technolo
 ## GitHub Analytics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vedavyasreddysomu&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="GitHub stats" />
 <img height="170" src="https://streak-stats.demolab.com?user=vedavyasreddysomu&hide_border=true&theme=tokyonight&background=0d1117" alt="GitHub streak" />
-</p>
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vedavyasreddysomu&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph" />
 </p>
 
 <p align="center">
